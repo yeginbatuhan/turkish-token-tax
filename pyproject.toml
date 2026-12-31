@@ -1,0 +1,27 @@
+[project]
+name = "turkish-token-tax"
+version = "0.1.0"
+description = "Measures how many more LLM tokens Turkish text costs than the same text in English."
+readme = "README.md"
+authors = [
+    { name = "Batuhan Yegin", email = "almirasoftware@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "httpx>=0.29.0",
+    "huggingface-hub>=2.9.0",
+    "tiktoken>=0.14.0",
+    "tokenizers>=0.21,<1",
+]
+
+[build-system]
+requires = ["uv_build>=0.14.0,<0.15.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+]
+
+[project.scripts]
+token-tax = "turkish_token_tax.cli:main"

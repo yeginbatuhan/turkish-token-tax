@@ -1,0 +1,22 @@
+<!DOCTYPE html><html lang="tr"><head><meta charset="utf-8"><style>
+body{margin:0;background:#0b0d12;color:#e7ebf2;font-family:"Segoe UI",system-ui,sans-serif}
+.c{width:1200px;height:1400px;box-sizing:border-box;padding:70px 72px;display:flex;flex-direction:column}
+.k{color:#a78bfa;font-size:26px;font-weight:600;letter-spacing:.06em;text-transform:uppercase}
+h1{font-size:76px;line-height:1.05;margin:18px 0 18px;letter-spacing:-.02em} h1 b{color:#a78bfa}
+.s{font-size:30px;color:#9aa4b6;margin:0 0 40px;line-height:1.4}
+.box{background:#141821;border:1px solid #232a36;border-radius:22px;padding:30px 32px;margin-bottom:30px}
+.lab{font-size:22px;color:#8b95a7;margin-bottom:14px}
+.chips{font-size:31px;line-height:2.05} .chips span{padding:4px 3px;border-radius:6px;margin-right:2px}
+.cnt{font-size:26px;color:#9aa4b6;margin-top:16px} .cnt b{color:#e7ebf2}
+.r{display:flex;align-items:center;margin:15px 0;font-size:27px} .l{width:390px} .t{flex:1;height:22px;background:#0f131a;border-radius:11px;margin:0 20px}
+.b{height:22px;border-radius:11px} .v{width:110px;text-align:right;font-weight:700;font-variant-numeric:tabular-nums}
+.f{margin-top:auto;display:flex;justify-content:space-between;font-size:25px;color:#8b95a7} .f b{color:#e7ebf2}
+</style></head><body><div class="c">
+<div class="k">Deneme · 40 paralel cümle</div>
+<h1>Türkçe yazınca LLM'ler<br><b>1,31× ile 2,06×</b> arası daha fazla token harcıyor</h1>
+<p class="s">Aynı anlamdaki cümlenin Türkçe token sayısı / İngilizce token sayısı. Token = API ücreti, bağlam penceresi, süre.</p>
+<div class="box"><div class="lab">GPT-4o tokenizer bu cümleyi böyle parçalıyor</div><div class="chips"><span style='background:#3b2f63'>Ek</span><span style='background:#1f4b3f'>ib</span><span style='background:#5a3a1e'>imize</span><span style='background:#1e3f5a'> kat</span><span style='background:#5a1e3f'>ıl</span><span style='background:#3f5a1e'>acak</span><span style='background:#3b2f63'>,</span><span style='background:#1f4b3f'> Python</span><span style='background:#5a3a1e'> ve</span><span style='background:#1e3f5a'> mak</span><span style='background:#5a1e3f'>ine</span><span style='background:#3f5a1e'> öğren</span><span style='background:#3b2f63'>mesi</span><span style='background:#1f4b3f'> konusunda</span><span style='background:#5a3a1e'> deney</span><span style='background:#1e3f5a'>imli</span><span style='background:#5a1e3f'> bir</span><span style='background:#3f5a1e'> müh</span><span style='background:#3b2f63'>endis</span><span style='background:#1f4b3f'> ar</span><span style='background:#5a3a1e'>ıyoruz</span><span style='background:#1e3f5a'>.</span></div>
+<div class="cnt">Türkçe <b>22 token</b> · aynı cümlenin İngilizcesi <b>17 token</b></div></div>
+<div class="box"><div class="lab">Türkçe / İngilizce token oranı (düşük = iyi)</div><div class='r'><div class='l'>Turkish GPT-2 (YTU Cosmos)</div><div class='t'><div class='b' style='width:25%;background:#34d399'></div></div><div class='v'>0,52×</div></div><div class='r'><div class='l'>gemma4:12b</div><div class='t'><div class='b' style='width:63%;background:#a78bfa'></div></div><div class='v'>1,31×</div></div><div class='r'><div class='l'>GPT-4o / o200k</div><div class='t'><div class='b' style='width:67%;background:#a78bfa'></div></div><div class='v'>1,39×</div></div><div class='r'><div class='l'>Mistral Nemo</div><div class='t'><div class='b' style='width:74%;background:#a78bfa'></div></div><div class='v'>1,53×</div></div><div class='r'><div class='l'>Qwen3</div><div class='t'><div class='b' style='width:80%;background:#a78bfa'></div></div><div class='v'>1,65×</div></div><div class='r'><div class='l'>GPT-4 / cl100k</div><div class='t'><div class='b' style='width:94%;background:#a78bfa'></div></div><div class='v'>1,94×</div></div><div class='r'><div class='l'>DeepSeek-V3</div><div class='t'><div class='b' style='width:100%;background:#a78bfa'></div></div><div class='v'>2,06×</div></div></div>
+<div class="f"><span>Canlı dene: <b>unickai.com/lab/turkish-token-tax</b></span><span>Batuhan Yegin – AI Developer</span></div>
+</div></body></html>

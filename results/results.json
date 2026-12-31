@@ -1,0 +1,1549 @@
+[
+  {
+    "label": "Turkish GPT-2 (YTU Cosmos)",
+    "family": "Hugging Face",
+    "pairs": 40,
+    "tr_tokens": 477,
+    "en_tokens": 924,
+    "tr_ascii_tokens": 668,
+    "tax": 0.516,
+    "ascii_tax": 0.723,
+    "tr_chars_per_token": 5.736,
+    "en_chars_per_token": 3.197,
+    "by_category": {
+      "günlük": 0.459,
+      "haber": 0.483,
+      "hukuk": 0.5,
+      "teknik": 0.558,
+      "iş ilanı": 0.584
+    },
+    "rows": [
+      {
+        "tr": 8,
+        "en": 26,
+        "tr_ascii": 14
+      },
+      {
+        "tr": 11,
+        "en": 21,
+        "tr_ascii": 13
+      },
+      {
+        "tr": 12,
+        "en": 29,
+        "tr_ascii": 15
+      },
+      {
+        "tr": 11,
+        "en": 24,
+        "tr_ascii": 13
+      },
+      {
+        "tr": 11,
+        "en": 21,
+        "tr_ascii": 15
+      },
+      {
+        "tr": 9,
+        "en": 21,
+        "tr_ascii": 13
+      },
+      {
+        "tr": 10,
+        "en": 19,
+        "tr_ascii": 14
+      },
+      {
+        "tr": 11,
+        "en": 20,
+        "tr_ascii": 11
+      },
+      {
+        "tr": 10,
+        "en": 19,
+        "tr_ascii": 13
+      },
+      {
+        "tr": 12,
+        "en": 22,
+        "tr_ascii": 18
+      },
+      {
+        "tr": 12,
+        "en": 26,
+        "tr_ascii": 20
+      },
+      {
+        "tr": 10,
+        "en": 17,
+        "tr_ascii": 15
+      },
+      {
+        "tr": 11,
+        "en": 24,
+        "tr_ascii": 14
+      },
+      {
+        "tr": 10,
+        "en": 23,
+        "tr_ascii": 16
+      },
+      {
+        "tr": 10,
+        "en": 26,
+        "tr_ascii": 17
+      },
+      {
+        "tr": 12,
+        "en": 23,
+        "tr_ascii": 17
+      },
+      {
+        "tr": 14,
+        "en": 22,
+        "tr_ascii": 20
+      },
+      {
+        "tr": 11,
+        "en": 25,
+        "tr_ascii": 15
+      },
+      {
+        "tr": 13,
+        "en": 27,
+        "tr_ascii": 21
+      },
+      {
+        "tr": 16,
+        "en": 34,
+        "tr_ascii": 23
+      },
+      {
+        "tr": 11,
+        "en": 27,
+        "tr_ascii": 16
+      },
+      {
+        "tr": 10,
+        "en": 23,
+        "tr_ascii": 14
+      },
+      {
+        "tr": 12,
+        "en": 20,
+        "tr_ascii": 17
+      },
+      {
+        "tr": 16,
+        "en": 28,
+        "tr_ascii": 21
+      },
+      {
+        "tr": 11,
+        "en": 20,
+        "tr_ascii": 15
+      },
+      {
+        "tr": 12,
+        "en": 18,
+        "tr_ascii": 18
+      },
+      {
+        "tr": 12,
+        "en": 26,
+        "tr_ascii": 19
+      },
+      {
+        "tr": 14,
+        "en": 25,
+        "tr_ascii": 20
+      },
+      {
+        "tr": 11,
+        "en": 15,
+        "tr_ascii": 15
+      },
+      {
+        "tr": 14,
+        "en": 25,
+        "tr_ascii": 19
+      },
+      {
+        "tr": 12,
+        "en": 25,
+        "tr_ascii": 17
+      },
+      {
+        "tr": 10,
+        "en": 18,
+        "tr_ascii": 16
+      },
+      {
+        "tr": 16,
+        "en": 28,
+        "tr_ascii": 21
+      },
+      {
+        "tr": 13,
+        "en": 21,
+        "tr_ascii": 16
+      },
+      {
+        "tr": 14,
+        "en": 30,
+        "tr_ascii": 16
+      },
+      {
+        "tr": 15,
+        "en": 22,
+        "tr_ascii": 18
+      },
+      {
+        "tr": 12,
+        "en": 18,
+        "tr_ascii": 20
+      },
+      {
+        "tr": 11,
+        "en": 22,
+        "tr_ascii": 17
+      },
+      {
+        "tr": 12,
+        "en": 24,
+        "tr_ascii": 16
+      },
+      {
+        "tr": 15,
+        "en": 20,
+        "tr_ascii": 20
+      }
+    ]
+  },
+  {
+    "label": "gemma4:12b",
+    "family": "Ollama",
+    "pairs": 40,
+    "tr_tokens": 736,
+    "en_tokens": 562,
+    "tr_ascii_tokens": 794,
+    "tax": 1.31,
+    "ascii_tax": 1.413,
+    "tr_chars_per_token": 3.717,
+    "en_chars_per_token": 5.256,
+    "by_category": {
+      "günlük": 1.034,
+      "haber": 1.402,
+      "hukuk": 1.402,
+      "teknik": 1.365,
+      "iş ilanı": 1.359
+    },
+    "rows": [
+      {
+        "tr": 14,
+        "en": 17,
+        "tr_ascii": 20
+      },
+      {
+        "tr": 20,
+        "en": 12,
+        "tr_ascii": 19
+      },
+      {
+        "tr": 14,
+        "en": 17,
+        "tr_ascii": 18
+      },
+      {
+        "tr": 16,
+        "en": 17,
+        "tr_ascii": 17
+      },
+      {
+        "tr": 16,
+        "en": 15,
+        "tr_ascii": 14
+      },
+      {
+        "tr": 15,
+        "en": 13,
+        "tr_ascii": 16
+      },
+      {
+        "tr": 14,
+        "en": 14,
+        "tr_ascii": 16
+      },
+      {
+        "tr": 12,
+        "en": 12,
+        "tr_ascii": 12
+      },
+      {
+        "tr": 15,
+        "en": 11,
+        "tr_ascii": 16
+      },
+      {
+        "tr": 17,
+        "en": 13,
+        "tr_ascii": 19
+      },
+      {
+        "tr": 22,
+        "en": 13,
+        "tr_ascii": 24
+      },
+      {
+        "tr": 17,
+        "en": 11,
+        "tr_ascii": 18
+      },
+      {
+        "tr": 18,
+        "en": 13,
+        "tr_ascii": 19
+      },
+      {
+        "tr": 16,
+        "en": 13,
+        "tr_ascii": 16
+      },
+      {
+        "tr": 20,
+        "en": 15,
+        "tr_ascii": 21
+      },
+      {
+        "tr": 18,
+        "en": 13,
+        "tr_ascii": 19
+      },
+      {
+        "tr": 24,
+        "en": 16,
+        "tr_ascii": 22
+      },
+      {
+        "tr": 21,
+        "en": 14,
+        "tr_ascii": 20
+      },
+      {
+        "tr": 21,
+        "en": 17,
+        "tr_ascii": 23
+      },
+      {
+        "tr": 28,
+        "en": 19,
+        "tr_ascii": 26
+      },
+      {
+        "tr": 19,
+        "en": 16,
+        "tr_ascii": 22
+      },
+      {
+        "tr": 17,
+        "en": 10,
+        "tr_ascii": 18
+      },
+      {
+        "tr": 18,
+        "en": 14,
+        "tr_ascii": 19
+      },
+      {
+        "tr": 23,
+        "en": 16,
+        "tr_ascii": 26
+      },
+      {
+        "tr": 17,
+        "en": 11,
+        "tr_ascii": 18
+      },
+      {
+        "tr": 20,
+        "en": 10,
+        "tr_ascii": 20
+      },
+      {
+        "tr": 17,
+        "en": 16,
+        "tr_ascii": 21
+      },
+      {
+        "tr": 19,
+        "en": 15,
+        "tr_ascii": 22
+      },
+      {
+        "tr": 13,
+        "en": 10,
+        "tr_ascii": 15
+      },
+      {
+        "tr": 21,
+        "en": 15,
+        "tr_ascii": 21
+      },
+      {
+        "tr": 16,
+        "en": 15,
+        "tr_ascii": 19
+      },
+      {
+        "tr": 19,
+        "en": 12,
+        "tr_ascii": 20
+      },
+      {
+        "tr": 21,
+        "en": 17,
+        "tr_ascii": 23
+      },
+      {
+        "tr": 18,
+        "en": 14,
+        "tr_ascii": 22
+      },
+      {
+        "tr": 20,
+        "en": 18,
+        "tr_ascii": 19
+      },
+      {
+        "tr": 21,
+        "en": 15,
+        "tr_ascii": 22
+      },
+      {
+        "tr": 19,
+        "en": 12,
+        "tr_ascii": 20
+      },
+      {
+        "tr": 19,
+        "en": 14,
+        "tr_ascii": 23
+      },
+      {
+        "tr": 21,
+        "en": 19,
+        "tr_ascii": 22
+      },
+      {
+        "tr": 20,
+        "en": 8,
+        "tr_ascii": 27
+      }
+    ]
+  },
+  {
+    "label": "GPT-4o / o200k",
+    "family": "OpenAI",
+    "pairs": 40,
+    "tr_tokens": 784,
+    "en_tokens": 564,
+    "tr_ascii_tokens": 830,
+    "tax": 1.39,
+    "ascii_tax": 1.472,
+    "tr_chars_per_token": 3.49,
+    "en_chars_per_token": 5.238,
+    "by_category": {
+      "günlük": 1.103,
+      "haber": 1.48,
+      "hukuk": 1.452,
+      "teknik": 1.514,
+      "iş ilanı": 1.419
+    },
+    "rows": [
+      {
+        "tr": 16,
+        "en": 17,
+        "tr_ascii": 21
+      },
+      {
+        "tr": 19,
+        "en": 12,
+        "tr_ascii": 19
+      },
+      {
+        "tr": 16,
+        "en": 17,
+        "tr_ascii": 20
+      },
+      {
+        "tr": 17,
+        "en": 17,
+        "tr_ascii": 16
+      },
+      {
+        "tr": 15,
+        "en": 15,
+        "tr_ascii": 14
+      },
+      {
+        "tr": 15,
+        "en": 13,
+        "tr_ascii": 16
+      },
+      {
+        "tr": 16,
+        "en": 14,
+        "tr_ascii": 16
+      },
+      {
+        "tr": 14,
+        "en": 11,
+        "tr_ascii": 14
+      },
+      {
+        "tr": 15,
+        "en": 11,
+        "tr_ascii": 16
+      },
+      {
+        "tr": 19,
+        "en": 13,
+        "tr_ascii": 20
+      },
+      {
+        "tr": 22,
+        "en": 13,
+        "tr_ascii": 25
+      },
+      {
+        "tr": 16,
+        "en": 11,
+        "tr_ascii": 17
+      },
+      {
+        "tr": 21,
+        "en": 13,
+        "tr_ascii": 21
+      },
+      {
+        "tr": 19,
+        "en": 13,
+        "tr_ascii": 17
+      },
+      {
+        "tr": 20,
+        "en": 15,
+        "tr_ascii": 22
+      },
+      {
+        "tr": 19,
+        "en": 13,
+        "tr_ascii": 19
+      },
+      {
+        "tr": 25,
+        "en": 16,
+        "tr_ascii": 23
+      },
+      {
+        "tr": 19,
+        "en": 15,
+        "tr_ascii": 20
+      },
+      {
+        "tr": 23,
+        "en": 17,
+        "tr_ascii": 24
+      },
+      {
+        "tr": 28,
+        "en": 20,
+        "tr_ascii": 27
+      },
+      {
+        "tr": 21,
+        "en": 16,
+        "tr_ascii": 24
+      },
+      {
+        "tr": 18,
+        "en": 10,
+        "tr_ascii": 19
+      },
+      {
+        "tr": 21,
+        "en": 14,
+        "tr_ascii": 21
+      },
+      {
+        "tr": 25,
+        "en": 16,
+        "tr_ascii": 27
+      },
+      {
+        "tr": 17,
+        "en": 11,
+        "tr_ascii": 18
+      },
+      {
+        "tr": 21,
+        "en": 10,
+        "tr_ascii": 21
+      },
+      {
+        "tr": 20,
+        "en": 16,
+        "tr_ascii": 24
+      },
+      {
+        "tr": 21,
+        "en": 15,
+        "tr_ascii": 23
+      },
+      {
+        "tr": 16,
+        "en": 10,
+        "tr_ascii": 17
+      },
+      {
+        "tr": 24,
+        "en": 15,
+        "tr_ascii": 24
+      },
+      {
+        "tr": 18,
+        "en": 15,
+        "tr_ascii": 20
+      },
+      {
+        "tr": 22,
+        "en": 13,
+        "tr_ascii": 23
+      },
+      {
+        "tr": 22,
+        "en": 17,
+        "tr_ascii": 23
+      },
+      {
+        "tr": 19,
+        "en": 14,
+        "tr_ascii": 23
+      },
+      {
+        "tr": 21,
+        "en": 18,
+        "tr_ascii": 20
+      },
+      {
+        "tr": 21,
+        "en": 15,
+        "tr_ascii": 22
+      },
+      {
+        "tr": 21,
+        "en": 12,
+        "tr_ascii": 22
+      },
+      {
+        "tr": 19,
+        "en": 14,
+        "tr_ascii": 23
+      },
+      {
+        "tr": 22,
+        "en": 19,
+        "tr_ascii": 22
+      },
+      {
+        "tr": 21,
+        "en": 8,
+        "tr_ascii": 27
+      }
+    ]
+  },
+  {
+    "label": "Mistral Nemo",
+    "family": "Hugging Face",
+    "pairs": 40,
+    "tr_tokens": 872,
+    "en_tokens": 571,
+    "tr_ascii_tokens": 907,
+    "tax": 1.527,
+    "ascii_tax": 1.588,
+    "tr_chars_per_token": 3.138,
+    "en_chars_per_token": 5.173,
+    "by_category": {
+      "günlük": 1.314,
+      "haber": 1.569,
+      "hukuk": 1.565,
+      "teknik": 1.61,
+      "iş ilanı": 1.59
+    },
+    "rows": [
+      {
+        "tr": 20,
+        "en": 17,
+        "tr_ascii": 22
+      },
+      {
+        "tr": 25,
+        "en": 13,
+        "tr_ascii": 25
+      },
+      {
+        "tr": 21,
+        "en": 17,
+        "tr_ascii": 23
+      },
+      {
+        "tr": 20,
+        "en": 17,
+        "tr_ascii": 20
+      },
+      {
+        "tr": 20,
+        "en": 15,
+        "tr_ascii": 19
+      },
+      {
+        "tr": 16,
+        "en": 14,
+        "tr_ascii": 16
+      },
+      {
+        "tr": 16,
+        "en": 14,
+        "tr_ascii": 17
+      },
+      {
+        "tr": 17,
+        "en": 11,
+        "tr_ascii": 16
+      },
+      {
+        "tr": 16,
+        "en": 11,
+        "tr_ascii": 17
+      },
+      {
+        "tr": 20,
+        "en": 13,
+        "tr_ascii": 21
+      },
+      {
+        "tr": 24,
+        "en": 13,
+        "tr_ascii": 26
+      },
+      {
+        "tr": 16,
+        "en": 11,
+        "tr_ascii": 19
+      },
+      {
+        "tr": 21,
+        "en": 13,
+        "tr_ascii": 21
+      },
+      {
+        "tr": 21,
+        "en": 13,
+        "tr_ascii": 18
+      },
+      {
+        "tr": 21,
+        "en": 15,
+        "tr_ascii": 22
+      },
+      {
+        "tr": 21,
+        "en": 13,
+        "tr_ascii": 20
+      },
+      {
+        "tr": 26,
+        "en": 16,
+        "tr_ascii": 27
+      },
+      {
+        "tr": 22,
+        "en": 15,
+        "tr_ascii": 22
+      },
+      {
+        "tr": 24,
+        "en": 17,
+        "tr_ascii": 25
+      },
+      {
+        "tr": 33,
+        "en": 19,
+        "tr_ascii": 31
+      },
+      {
+        "tr": 23,
+        "en": 16,
+        "tr_ascii": 26
+      },
+      {
+        "tr": 19,
+        "en": 10,
+        "tr_ascii": 20
+      },
+      {
+        "tr": 22,
+        "en": 14,
+        "tr_ascii": 23
+      },
+      {
+        "tr": 25,
+        "en": 17,
+        "tr_ascii": 27
+      },
+      {
+        "tr": 21,
+        "en": 11,
+        "tr_ascii": 24
+      },
+      {
+        "tr": 21,
+        "en": 10,
+        "tr_ascii": 23
+      },
+      {
+        "tr": 19,
+        "en": 16,
+        "tr_ascii": 21
+      },
+      {
+        "tr": 25,
+        "en": 15,
+        "tr_ascii": 24
+      },
+      {
+        "tr": 16,
+        "en": 10,
+        "tr_ascii": 17
+      },
+      {
+        "tr": 23,
+        "en": 15,
+        "tr_ascii": 23
+      },
+      {
+        "tr": 20,
+        "en": 15,
+        "tr_ascii": 21
+      },
+      {
+        "tr": 24,
+        "en": 13,
+        "tr_ascii": 26
+      },
+      {
+        "tr": 27,
+        "en": 17,
+        "tr_ascii": 28
+      },
+      {
+        "tr": 21,
+        "en": 15,
+        "tr_ascii": 25
+      },
+      {
+        "tr": 24,
+        "en": 18,
+        "tr_ascii": 23
+      },
+      {
+        "tr": 22,
+        "en": 15,
+        "tr_ascii": 23
+      },
+      {
+        "tr": 25,
+        "en": 14,
+        "tr_ascii": 28
+      },
+      {
+        "tr": 24,
+        "en": 14,
+        "tr_ascii": 24
+      },
+      {
+        "tr": 28,
+        "en": 19,
+        "tr_ascii": 26
+      },
+      {
+        "tr": 23,
+        "en": 10,
+        "tr_ascii": 28
+      }
+    ]
+  },
+  {
+    "label": "Qwen3",
+    "family": "Hugging Face",
+    "pairs": 40,
+    "tr_tokens": 931,
+    "en_tokens": 564,
+    "tr_ascii_tokens": 1008,
+    "tax": 1.651,
+    "ascii_tax": 1.787,
+    "tr_chars_per_token": 2.939,
+    "en_chars_per_token": 5.238,
+    "by_category": {
+      "günlük": 1.376,
+      "haber": 1.745,
+      "hukuk": 1.74,
+      "teknik": 1.74,
+      "iş ilanı": 1.669
+    },
+    "rows": [
+      {
+        "tr": 20,
+        "en": 17,
+        "tr_ascii": 23
+      },
+      {
+        "tr": 25,
+        "en": 13,
+        "tr_ascii": 26
+      },
+      {
+        "tr": 23,
+        "en": 17,
+        "tr_ascii": 24
+      },
+      {
+        "tr": 22,
+        "en": 17,
+        "tr_ascii": 21
+      },
+      {
+        "tr": 20,
+        "en": 15,
+        "tr_ascii": 20
+      },
+      {
+        "tr": 17,
+        "en": 13,
+        "tr_ascii": 17
+      },
+      {
+        "tr": 17,
+        "en": 14,
+        "tr_ascii": 18
+      },
+      {
+        "tr": 17,
+        "en": 11,
+        "tr_ascii": 16
+      },
+      {
+        "tr": 17,
+        "en": 11,
+        "tr_ascii": 19
+      },
+      {
+        "tr": 25,
+        "en": 13,
+        "tr_ascii": 27
+      },
+      {
+        "tr": 25,
+        "en": 13,
+        "tr_ascii": 29
+      },
+      {
+        "tr": 21,
+        "en": 11,
+        "tr_ascii": 22
+      },
+      {
+        "tr": 26,
+        "en": 13,
+        "tr_ascii": 25
+      },
+      {
+        "tr": 21,
+        "en": 13,
+        "tr_ascii": 23
+      },
+      {
+        "tr": 24,
+        "en": 15,
+        "tr_ascii": 26
+      },
+      {
+        "tr": 19,
+        "en": 13,
+        "tr_ascii": 22
+      },
+      {
+        "tr": 27,
+        "en": 16,
+        "tr_ascii": 25
+      },
+      {
+        "tr": 26,
+        "en": 15,
+        "tr_ascii": 27
+      },
+      {
+        "tr": 26,
+        "en": 17,
+        "tr_ascii": 32
+      },
+      {
+        "tr": 33,
+        "en": 19,
+        "tr_ascii": 32
+      },
+      {
+        "tr": 28,
+        "en": 16,
+        "tr_ascii": 32
+      },
+      {
+        "tr": 22,
+        "en": 10,
+        "tr_ascii": 22
+      },
+      {
+        "tr": 23,
+        "en": 14,
+        "tr_ascii": 27
+      },
+      {
+        "tr": 29,
+        "en": 16,
+        "tr_ascii": 31
+      },
+      {
+        "tr": 22,
+        "en": 11,
+        "tr_ascii": 24
+      },
+      {
+        "tr": 21,
+        "en": 10,
+        "tr_ascii": 24
+      },
+      {
+        "tr": 23,
+        "en": 16,
+        "tr_ascii": 26
+      },
+      {
+        "tr": 23,
+        "en": 15,
+        "tr_ascii": 27
+      },
+      {
+        "tr": 19,
+        "en": 10,
+        "tr_ascii": 20
+      },
+      {
+        "tr": 26,
+        "en": 15,
+        "tr_ascii": 27
+      },
+      {
+        "tr": 21,
+        "en": 15,
+        "tr_ascii": 24
+      },
+      {
+        "tr": 26,
+        "en": 12,
+        "tr_ascii": 27
+      },
+      {
+        "tr": 28,
+        "en": 17,
+        "tr_ascii": 32
+      },
+      {
+        "tr": 24,
+        "en": 14,
+        "tr_ascii": 31
+      },
+      {
+        "tr": 24,
+        "en": 18,
+        "tr_ascii": 24
+      },
+      {
+        "tr": 27,
+        "en": 15,
+        "tr_ascii": 27
+      },
+      {
+        "tr": 25,
+        "en": 12,
+        "tr_ascii": 27
+      },
+      {
+        "tr": 20,
+        "en": 14,
+        "tr_ascii": 24
+      },
+      {
+        "tr": 28,
+        "en": 19,
+        "tr_ascii": 29
+      },
+      {
+        "tr": 21,
+        "en": 9,
+        "tr_ascii": 29
+      }
+    ]
+  },
+  {
+    "label": "GPT-4 / cl100k",
+    "family": "OpenAI",
+    "pairs": 40,
+    "tr_tokens": 1095,
+    "en_tokens": 564,
+    "tr_ascii_tokens": 1020,
+    "tax": 1.941,
+    "ascii_tax": 1.809,
+    "tr_chars_per_token": 2.499,
+    "en_chars_per_token": 5.238,
+    "by_category": {
+      "günlük": 1.53,
+      "haber": 2.059,
+      "hukuk": 2.057,
+      "teknik": 2.087,
+      "iş ilanı": 2.0
+    },
+    "rows": [
+      {
+        "tr": 29,
+        "en": 17,
+        "tr_ascii": 23
+      },
+      {
+        "tr": 26,
+        "en": 13,
+        "tr_ascii": 26
+      },
+      {
+        "tr": 26,
+        "en": 17,
+        "tr_ascii": 25
+      },
+      {
+        "tr": 23,
+        "en": 17,
+        "tr_ascii": 21
+      },
+      {
+        "tr": 22,
+        "en": 15,
+        "tr_ascii": 21
+      },
+      {
+        "tr": 18,
+        "en": 13,
+        "tr_ascii": 17
+      },
+      {
+        "tr": 17,
+        "en": 14,
+        "tr_ascii": 18
+      },
+      {
+        "tr": 18,
+        "en": 11,
+        "tr_ascii": 17
+      },
+      {
+        "tr": 19,
+        "en": 11,
+        "tr_ascii": 19
+      },
+      {
+        "tr": 29,
+        "en": 13,
+        "tr_ascii": 27
+      },
+      {
+        "tr": 33,
+        "en": 13,
+        "tr_ascii": 29
+      },
+      {
+        "tr": 24,
+        "en": 11,
+        "tr_ascii": 22
+      },
+      {
+        "tr": 27,
+        "en": 13,
+        "tr_ascii": 25
+      },
+      {
+        "tr": 26,
+        "en": 13,
+        "tr_ascii": 23
+      },
+      {
+        "tr": 29,
+        "en": 15,
+        "tr_ascii": 26
+      },
+      {
+        "tr": 23,
+        "en": 13,
+        "tr_ascii": 22
+      },
+      {
+        "tr": 31,
+        "en": 16,
+        "tr_ascii": 26
+      },
+      {
+        "tr": 30,
+        "en": 15,
+        "tr_ascii": 28
+      },
+      {
+        "tr": 34,
+        "en": 17,
+        "tr_ascii": 33
+      },
+      {
+        "tr": 38,
+        "en": 19,
+        "tr_ascii": 32
+      },
+      {
+        "tr": 32,
+        "en": 16,
+        "tr_ascii": 32
+      },
+      {
+        "tr": 25,
+        "en": 10,
+        "tr_ascii": 22
+      },
+      {
+        "tr": 29,
+        "en": 14,
+        "tr_ascii": 27
+      },
+      {
+        "tr": 34,
+        "en": 16,
+        "tr_ascii": 31
+      },
+      {
+        "tr": 27,
+        "en": 11,
+        "tr_ascii": 25
+      },
+      {
+        "tr": 27,
+        "en": 10,
+        "tr_ascii": 24
+      },
+      {
+        "tr": 31,
+        "en": 16,
+        "tr_ascii": 26
+      },
+      {
+        "tr": 31,
+        "en": 15,
+        "tr_ascii": 27
+      },
+      {
+        "tr": 22,
+        "en": 10,
+        "tr_ascii": 20
+      },
+      {
+        "tr": 29,
+        "en": 15,
+        "tr_ascii": 27
+      },
+      {
+        "tr": 24,
+        "en": 15,
+        "tr_ascii": 24
+      },
+      {
+        "tr": 26,
+        "en": 12,
+        "tr_ascii": 27
+      },
+      {
+        "tr": 33,
+        "en": 17,
+        "tr_ascii": 32
+      },
+      {
+        "tr": 30,
+        "en": 14,
+        "tr_ascii": 31
+      },
+      {
+        "tr": 26,
+        "en": 18,
+        "tr_ascii": 24
+      },
+      {
+        "tr": 29,
+        "en": 15,
+        "tr_ascii": 27
+      },
+      {
+        "tr": 28,
+        "en": 12,
+        "tr_ascii": 28
+      },
+      {
+        "tr": 29,
+        "en": 14,
+        "tr_ascii": 26
+      },
+      {
+        "tr": 32,
+        "en": 19,
+        "tr_ascii": 29
+      },
+      {
+        "tr": 29,
+        "en": 9,
+        "tr_ascii": 31
+      }
+    ]
+  },
+  {
+    "label": "DeepSeek-V3",
+    "family": "Hugging Face",
+    "pairs": 40,
+    "tr_tokens": 1165,
+    "en_tokens": 567,
+    "tr_ascii_tokens": 1019,
+    "tax": 2.055,
+    "ascii_tax": 1.797,
+    "tr_chars_per_token": 2.348,
+    "en_chars_per_token": 5.21,
+    "by_category": {
+      "günlük": 1.595,
+      "haber": 2.147,
+      "hukuk": 2.097,
+      "teknik": 2.264,
+      "iş ilanı": 2.193
+    },
+    "rows": [
+      {
+        "tr": 30,
+        "en": 17,
+        "tr_ascii": 23
+      },
+      {
+        "tr": 26,
+        "en": 12,
+        "tr_ascii": 25
+      },
+      {
+        "tr": 26,
+        "en": 17,
+        "tr_ascii": 25
+      },
+      {
+        "tr": 21,
+        "en": 17,
+        "tr_ascii": 21
+      },
+      {
+        "tr": 23,
+        "en": 15,
+        "tr_ascii": 21
+      },
+      {
+        "tr": 20,
+        "en": 13,
+        "tr_ascii": 17
+      },
+      {
+        "tr": 20,
+        "en": 14,
+        "tr_ascii": 18
+      },
+      {
+        "tr": 19,
+        "en": 11,
+        "tr_ascii": 19
+      },
+      {
+        "tr": 19,
+        "en": 11,
+        "tr_ascii": 19
+      },
+      {
+        "tr": 29,
+        "en": 13,
+        "tr_ascii": 27
+      },
+      {
+        "tr": 36,
+        "en": 13,
+        "tr_ascii": 30
+      },
+      {
+        "tr": 25,
+        "en": 11,
+        "tr_ascii": 22
+      },
+      {
+        "tr": 28,
+        "en": 13,
+        "tr_ascii": 25
+      },
+      {
+        "tr": 28,
+        "en": 13,
+        "tr_ascii": 23
+      },
+      {
+        "tr": 30,
+        "en": 15,
+        "tr_ascii": 25
+      },
+      {
+        "tr": 24,
+        "en": 13,
+        "tr_ascii": 21
+      },
+      {
+        "tr": 31,
+        "en": 16,
+        "tr_ascii": 27
+      },
+      {
+        "tr": 30,
+        "en": 15,
+        "tr_ascii": 28
+      },
+      {
+        "tr": 35,
+        "en": 17,
+        "tr_ascii": 31
+      },
+      {
+        "tr": 38,
+        "en": 19,
+        "tr_ascii": 32
+      },
+      {
+        "tr": 34,
+        "en": 17,
+        "tr_ascii": 31
+      },
+      {
+        "tr": 26,
+        "en": 10,
+        "tr_ascii": 21
+      },
+      {
+        "tr": 31,
+        "en": 14,
+        "tr_ascii": 27
+      },
+      {
+        "tr": 35,
+        "en": 16,
+        "tr_ascii": 30
+      },
+      {
+        "tr": 30,
+        "en": 11,
+        "tr_ascii": 24
+      },
+      {
+        "tr": 31,
+        "en": 10,
+        "tr_ascii": 24
+      },
+      {
+        "tr": 33,
+        "en": 16,
+        "tr_ascii": 26
+      },
+      {
+        "tr": 31,
+        "en": 15,
+        "tr_ascii": 26
+      },
+      {
+        "tr": 24,
+        "en": 11,
+        "tr_ascii": 21
+      },
+      {
+        "tr": 32,
+        "en": 15,
+        "tr_ascii": 28
+      },
+      {
+        "tr": 28,
+        "en": 15,
+        "tr_ascii": 25
+      },
+      {
+        "tr": 31,
+        "en": 13,
+        "tr_ascii": 27
+      },
+      {
+        "tr": 33,
+        "en": 17,
+        "tr_ascii": 32
+      },
+      {
+        "tr": 35,
+        "en": 15,
+        "tr_ascii": 32
+      },
+      {
+        "tr": 30,
+        "en": 18,
+        "tr_ascii": 24
+      },
+      {
+        "tr": 32,
+        "en": 15,
+        "tr_ascii": 27
+      },
+      {
+        "tr": 34,
+        "en": 13,
+        "tr_ascii": 29
+      },
+      {
+        "tr": 31,
+        "en": 14,
+        "tr_ascii": 25
+      },
+      {
+        "tr": 34,
+        "en": 19,
+        "tr_ascii": 30
+      },
+      {
+        "tr": 32,
+        "en": 8,
+        "tr_ascii": 31
+      }
+    ]
+  }
+]
