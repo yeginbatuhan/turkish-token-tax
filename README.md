@@ -60,6 +60,14 @@ Hugging Face tokenizers are downloaded on first run (only the `tokenizer.json`, 
 
 Inspired by [How LLMs work, an intuitive and visual guide](https://www.jonathanlhuang.com/llms/) (Hacker News front page, Dec 2026), whose tokenization section made me wonder what the picture looks like for Turkish.
 
+Related work I found afterwards, worth reading:
+
+- [The Invisible Tax on Turkish: Why AI Costs Us More](https://pub.towardsai.net/the-invisible-tax-on-turkish-why-ai-costs-us-more-d748c2126011) (Towards AI) reports similar ratios, e.g. about 1.4× for GPT-4o.
+- Bayram et al., [Tokenization Standards for Linguistic Integrity: Turkish as a Benchmark](https://arxiv.org/abs/2502.07057) evaluates tokenizers on Turkish MMLU (token count, %TR, token purity).
+- [TabiBERT](https://arxiv.org/abs/2512.23065) measures fertility of multilingual vs Turkish-specific tokenizers.
+
+What this repo adds: the same sentences measured in both languages with open code and data, an ASCII-folding check, and an in-browser Turkish demo.
+
 ---
 
 Built by **Batuhan Yegin – AI Developer** · [LinkedIn](https://linkedin.com/in/yeginbatuhan) · [GitHub](https://github.com/yeginbatuhan)
